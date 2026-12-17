@@ -1,0 +1,2 @@
+# Generated CSV evidence intentionally retains standard CRLF record endings.
+*.csv whitespace=cr-at-eol

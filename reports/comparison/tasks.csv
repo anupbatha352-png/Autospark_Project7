@@ -1,0 +1,120 @@
+case,family,choices,method,selected,usable,rows,share,ties,tie_mean,reversed
+01-service,Histogram,2,original,resolution_days,30,30,1.0,1,1.0,compensation_amount
+01-service,Histogram,2,alphabetical,compensation_amount,24,30,0.8,1,0.8,
+01-service,Histogram,2,compass,compensation_amount,24,30,0.8,2,0.9,
+01-service,Histogram,2,coverage,resolution_days,30,30,1.0,1,1.0,
+01-service,Histogram,2,half,resolution_days,30,30,1.0,1,1.0,
+01-service,Histogram,2,double,resolution_days,30,30,1.0,1,1.0,
+01-service,Histogram,2,ranked,resolution_days,30,30,1.0,1,1.0,resolution_days
+01-service,Category mean,2,original,channel|resolution_days,30,30,1.0,1,1.0,channel|compensation_amount
+01-service,Category mean,2,alphabetical,channel|compensation_amount,24,30,0.8,1,0.8,
+01-service,Category mean,2,compass,channel|compensation_amount,24,30,0.8,2,0.9,
+01-service,Category mean,2,coverage,channel|resolution_days,30,30,1.0,1,1.0,
+01-service,Category mean,2,half,channel|resolution_days,30,30,1.0,1,1.0,
+01-service,Category mean,2,double,channel|resolution_days,30,30,1.0,1,1.0,
+01-service,Category mean,2,ranked,channel|resolution_days,30,30,1.0,1,1.0,channel|resolution_days
+01-service,Daily trend,2,original,created_at|resolution_days,30,30,1.0,1,1.0,created_at|compensation_amount
+01-service,Daily trend,2,alphabetical,created_at|compensation_amount,24,30,0.8,1,0.8,
+01-service,Daily trend,2,compass,created_at|compensation_amount,24,30,0.8,2,0.9,
+01-service,Daily trend,2,coverage,created_at|resolution_days,30,30,1.0,1,1.0,
+01-service,Daily trend,2,half,created_at|resolution_days,30,30,1.0,1,1.0,
+01-service,Daily trend,2,double,created_at|resolution_days,30,30,1.0,1,1.0,
+01-service,Daily trend,2,ranked,created_at|resolution_days,30,30,1.0,1,1.0,created_at|resolution_days
+02-sensors,Histogram,2,original,temperature,40,40,1.0,1,1.0,pressure
+02-sensors,Histogram,2,alphabetical,pressure,40,40,1.0,1,1.0,
+02-sensors,Histogram,2,compass,pressure,40,40,1.0,2,1.0,
+02-sensors,Histogram,2,coverage,pressure,40,40,1.0,2,1.0,
+02-sensors,Histogram,2,half,pressure,40,40,1.0,2,1.0,
+02-sensors,Histogram,2,double,pressure,40,40,1.0,2,1.0,
+02-sensors,Histogram,2,ranked,pressure,40,40,1.0,2,1.0,pressure
+03-categories,Category counts,2,original,channel,24,24,1.0,1,1.0,region
+03-categories,Category counts,2,alphabetical,channel,24,24,1.0,1,1.0,
+03-categories,Category counts,2,compass,channel,24,24,1.0,2,1.0,
+03-categories,Category counts,2,coverage,channel,24,24,1.0,2,1.0,
+03-categories,Category counts,2,half,region,24,24,1.0,1,1.0,
+03-categories,Category counts,2,double,region,24,24,1.0,1,1.0,
+03-categories,Category counts,2,ranked,region,24,24,1.0,1,1.0,region
+07-mixed-values,Category counts,2,original,date_text,4,4,1.0,1,1.0,amount
+07-mixed-values,Category counts,2,alphabetical,amount,3,4,0.75,1,0.75,
+07-mixed-values,Category counts,2,compass,amount,3,4,0.75,2,0.875,
+07-mixed-values,Category counts,2,coverage,date_text,4,4,1.0,1,1.0,
+07-mixed-values,Category counts,2,half,date_text,4,4,1.0,1,1.0,
+07-mixed-values,Category counts,2,double,date_text,4,4,1.0,1,1.0,
+07-mixed-values,Category counts,2,ranked,date_text,4,4,1.0,1,1.0,date_text
+coverage,Histogram,3,original,visits,7,10,0.7,1,0.7,margin
+coverage,Histogram,3,alphabetical,margin,10,10,1.0,1,1.0,
+coverage,Histogram,3,compass,margin,10,10,1.0,3,0.9,
+coverage,Histogram,3,coverage,margin,10,10,1.0,2,1.0,
+coverage,Histogram,3,half,margin,10,10,1.0,1,1.0,
+coverage,Histogram,3,double,margin,10,10,1.0,1,1.0,
+coverage,Histogram,3,ranked,margin,10,10,1.0,1,1.0,margin
+coverage,Category counts,2,original,group,10,10,1.0,1,1.0,zone
+coverage,Category counts,2,alphabetical,group,10,10,1.0,1,1.0,
+coverage,Category counts,2,compass,group,10,10,1.0,2,1.0,
+coverage,Category counts,2,coverage,group,10,10,1.0,2,1.0,
+coverage,Category counts,2,half,zone,10,10,1.0,1,1.0,
+coverage,Category counts,2,double,zone,10,10,1.0,1,1.0,
+coverage,Category counts,2,ranked,zone,10,10,1.0,1,1.0,zone
+coverage,Category mean,6,original,group|visits,7,10,0.7,1,0.7,zone|margin
+coverage,Category mean,6,alphabetical,group|margin,10,10,1.0,1,1.0,
+coverage,Category mean,6,compass,group|margin,10,10,1.0,6,0.9,
+coverage,Category mean,6,coverage,group|margin,10,10,1.0,4,1.0,
+coverage,Category mean,6,half,zone|margin,10,10,1.0,1,1.0,
+coverage,Category mean,6,double,zone|margin,10,10,1.0,1,1.0,
+coverage,Category mean,6,ranked,zone|margin,10,10,1.0,1,1.0,zone|margin
+coverage,Scatter,3,original,spend|visits,7,10,0.7,1,0.7,margin|spend
+coverage,Scatter,3,alphabetical,margin|spend,10,10,1.0,1,1.0,
+coverage,Scatter,3,compass,margin|spend,10,10,1.0,3,0.7999999999999999,
+coverage,Scatter,3,coverage,margin|spend,10,10,1.0,1,1.0,
+coverage,Scatter,3,half,margin|spend,10,10,1.0,1,1.0,
+coverage,Scatter,3,double,margin|spend,10,10,1.0,1,1.0,
+coverage,Scatter,3,ranked,margin|spend,10,10,1.0,1,1.0,margin|spend
+paired,Histogram,3,original,alpha,8,10,0.8,1,0.8,gamma
+paired,Histogram,3,alphabetical,alpha,8,10,0.8,1,0.8,
+paired,Histogram,3,compass,alpha,8,10,0.8,3,0.7666666666666667,
+paired,Histogram,3,coverage,alpha,8,10,0.8,2,0.8,
+paired,Histogram,3,half,alpha,8,10,0.8,2,0.8,
+paired,Histogram,3,double,alpha,8,10,0.8,2,0.8,
+paired,Histogram,3,ranked,alpha,8,10,0.8,2,0.8,alpha
+paired,Category mean,3,original,unit|alpha,8,10,0.8,1,0.8,unit|gamma
+paired,Category mean,3,alphabetical,unit|alpha,8,10,0.8,1,0.8,
+paired,Category mean,3,compass,unit|alpha,8,10,0.8,3,0.7666666666666667,
+paired,Category mean,3,coverage,unit|alpha,8,10,0.8,2,0.8,
+paired,Category mean,3,half,unit|alpha,8,10,0.8,2,0.8,
+paired,Category mean,3,double,unit|alpha,8,10,0.8,2,0.8,
+paired,Category mean,3,ranked,unit|alpha,8,10,0.8,2,0.8,unit|alpha
+paired,Scatter,3,original,alpha|beta,6,10,0.6,1,0.6,beta|gamma
+paired,Scatter,3,alphabetical,alpha|beta,6,10,0.6,1,0.6,
+paired,Scatter,3,compass,alpha|beta,6,10,0.6,3,0.5333333333333333,
+paired,Scatter,3,coverage,alpha|beta,6,10,0.6,1,0.6,
+paired,Scatter,3,half,alpha|beta,6,10,0.6,1,0.6,
+paired,Scatter,3,double,alpha|beta,6,10,0.6,1,0.6,
+paired,Scatter,3,ranked,alpha|beta,6,10,0.6,1,0.6,alpha|beta
+penguins-normalised,Histogram,5,original,bill_length_mm,342,344,0.9941860465116279,1,0.9941860465116279,year
+penguins-normalised,Histogram,5,alphabetical,bill_depth_mm,342,344,0.9941860465116279,1,0.9941860465116279,
+penguins-normalised,Histogram,5,compass,bill_depth_mm,342,344,0.9941860465116279,5,0.9953488372093023,
+penguins-normalised,Histogram,5,coverage,year,344,344,1.0,1,1.0,
+penguins-normalised,Histogram,5,half,year,344,344,1.0,1,1.0,
+penguins-normalised,Histogram,5,double,year,344,344,1.0,1,1.0,
+penguins-normalised,Histogram,5,ranked,year,344,344,1.0,1,1.0,year
+penguins-normalised,Category counts,3,original,species,344,344,1.0,1,1.0,sex
+penguins-normalised,Category counts,3,alphabetical,island,344,344,1.0,1,1.0,
+penguins-normalised,Category counts,3,compass,island,344,344,1.0,3,0.9893410852713178,
+penguins-normalised,Category counts,3,coverage,island,344,344,1.0,2,1.0,
+penguins-normalised,Category counts,3,half,island,344,344,1.0,2,1.0,
+penguins-normalised,Category counts,3,double,island,344,344,1.0,2,1.0,
+penguins-normalised,Category counts,3,ranked,island,344,344,1.0,2,1.0,island
+penguins-normalised,Category mean,15,original,species|bill_length_mm,342,344,0.9941860465116279,1,0.9941860465116279,sex|year
+penguins-normalised,Category mean,15,alphabetical,island|bill_depth_mm,342,344,0.9941860465116279,1,0.9941860465116279,
+penguins-normalised,Category mean,15,compass,island|bill_depth_mm,342,344,0.9941860465116279,15,0.9862403100775194,
+penguins-normalised,Category mean,15,coverage,island|year,344,344,1.0,2,1.0,
+penguins-normalised,Category mean,15,half,island|year,344,344,1.0,2,1.0,
+penguins-normalised,Category mean,15,double,island|year,344,344,1.0,2,1.0,
+penguins-normalised,Category mean,15,ranked,island|year,344,344,1.0,2,1.0,island|year
+penguins-normalised,Scatter,10,original,bill_depth_mm|bill_length_mm,342,344,0.9941860465116279,1,0.9941860465116279,body_mass_g|year
+penguins-normalised,Scatter,10,alphabetical,bill_depth_mm|bill_length_mm,342,344,0.9941860465116279,1,0.9941860465116279,
+penguins-normalised,Scatter,10,compass,bill_depth_mm|bill_length_mm,342,344,0.9941860465116279,10,0.9941860465116279,
+penguins-normalised,Scatter,10,coverage,bill_depth_mm|bill_length_mm,342,344,0.9941860465116279,10,0.9941860465116279,
+penguins-normalised,Scatter,10,half,bill_depth_mm|bill_length_mm,342,344,0.9941860465116279,10,0.9941860465116279,
+penguins-normalised,Scatter,10,double,bill_depth_mm|bill_length_mm,342,344,0.9941860465116279,10,0.9941860465116279,
+penguins-normalised,Scatter,10,ranked,bill_depth_mm|bill_length_mm,342,344,0.9941860465116279,10,0.9941860465116279,bill_depth_mm|bill_length_mm

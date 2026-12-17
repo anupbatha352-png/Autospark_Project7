@@ -1,0 +1,113 @@
+{
+  "started_utc": "2026-10-28T13:49:06.033063+00:00",
+  "platform": "macOS-26.4.1-arm64-arm-64bit",
+  "architecture": "arm64",
+  "python": "3.12.16 (main, Oct 26 2026, 13:59:40) [Clang 23.1.3 ]",
+  "logical_cpus": 10,
+  "versions": {
+    "pandas": "2.3.3",
+    "pyspark": "4.0.2",
+    "plotly": "6.9.0"
+  },
+  "repeats": 3,
+  "warmups_per_size": 1,
+  "spark_master": "local[2]",
+  "shuffle_partitions": 2,
+  "schema": "record_id:long, category:string, amount:double",
+  "memory_measured": false,
+  "method": "CSV read + row/null/duplicate counts + amount sum/mean + category sums; explicit schema; no Spark cache; lazy actions fully materialized",
+  "limits": [
+    "OS file cache is not cleared; runs are warmed.",
+    "One process with a reused Spark JVM; Pandas and Spark run sequentially.",
+    "Engine order alternates between timed repetitions.",
+    "Python imports and data generation are excluded; Spark startup is separate.",
+    "Background applications may affect results; this is a local exploratory run.",
+    "Memory usage is not measured; Spark memory includes a separate JVM.",
+    "Not a complete app benchmark: UI, profiling inference, cleaning, recommendations and charts are excluded."
+  ],
+  "java": "openjdk version \"21.0.13\" 2026-10-20 LTS\nOpenJDK Runtime Environment Temurin-21.0.13+9 (build 21.0.13+9-LTS)\nOpenJDK 64-Bit Server VM Temurin-21.0.13+9 (build 21.0.13+9-LTS, mixed mode, sharing)",
+  "physical_memory_bytes": 17179869184,
+  "processor": "Apple M5",
+  "spark_session_start_seconds": 1.5824936249991879,
+  "datasets": [
+    {
+      "rows": 10000,
+      "bytes": 194275,
+      "sha256": "7429824f6a22309027323c26be52bf0169f3ada504e7688249fea61bb4c91d26",
+      "pandas_warmup_seconds": 0.004198833999907947,
+      "spark_warmup_seconds": 1.414509375000307,
+      "verified_result": {
+        "rows": 10000,
+        "missing": 589,
+        "duplicates": 199,
+        "total": 470515.4,
+        "mean": 49.99632345128042,
+        "groups": {
+          "group_0": 37652.3,
+          "group_1": 47021.21,
+          "group_2": 47001.12,
+          "group_3": 47081.16,
+          "group_4": 47061.24,
+          "group_5": 47041.15,
+          "group_6": 47021.06,
+          "group_7": 47101.27,
+          "group_8": 47081.18,
+          "group_9": 56453.71
+        }
+      }
+    },
+    {
+      "rows": 100000,
+      "bytes": 2042559,
+      "sha256": "96777cf90e0f4783e1c395d54887aaf3bba7c1dab628e6f943192009624db3e2",
+      "pandas_warmup_seconds": 0.014512083000226994,
+      "spark_warmup_seconds": 0.2601400410003407,
+      "verified_result": {
+        "rows": 100000,
+        "missing": 5883,
+        "duplicates": 1999,
+        "total": 4706316.17,
+        "mean": 50.00495309030249,
+        "groups": {
+          "group_0": 376493.3,
+          "group_1": 470217.52,
+          "group_2": 470317.64,
+          "group_3": 470417.76,
+          "group_4": 470417.54,
+          "group_5": 470617.6,
+          "group_6": 470717.72,
+          "group_7": 470717.67,
+          "group_8": 470817.56,
+          "group_9": 565581.86
+        }
+      }
+    },
+    {
+      "rows": 1000000,
+      "bytes": 21425381,
+      "sha256": "94238edb7ed246046d73e1a39e6436c6ccdfce657110a45d6c523c48bf242098",
+      "pandas_warmup_seconds": 0.1347333340008845,
+      "spark_warmup_seconds": 0.9751230000001669,
+      "verified_result": {
+        "rows": 1000000,
+        "missing": 58824,
+        "duplicates": 19999,
+        "total": 47063246.849999994,
+        "mean": 50.004724780487386,
+        "groups": {
+          "group_0": 3764710.9,
+          "group_1": 4702064.57,
+          "group_2": 4703064.66,
+          "group_3": 4704064.84,
+          "group_4": 4704864.68,
+          "group_5": 4705864.6,
+          "group_6": 4706864.78,
+          "group_7": 4707764.79,
+          "group_8": 4708664.54,
+          "group_9": 5655318.49
+        }
+      }
+    }
+  ],
+  "finished_utc": "2026-10-28T13:49:15.584394+00:00"
+}

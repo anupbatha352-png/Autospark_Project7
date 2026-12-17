@@ -1,0 +1,11 @@
+unit,alpha,beta,gamma
+One,,15,18
+Two,,16,19
+One,4,,22
+Two,8,,24
+One,12,10,
+Two,16,8,
+One,20,6,
+Two,24,4,8
+One,28,2,9
+Two,32,1,11

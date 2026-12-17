@@ -1,0 +1,30 @@
+# Local environments and editor files
+.venv
+.tools/
+.vscode/
+*.code-workspace
+.DS_Store
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# Local data and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+data/uploads/
+*.log
+spark-warehouse/
+artifacts/
+metastore_db/
+derby.log
+
+# Generated exports and working documents
+reports/benchmark/**/comparison.html
+*.docx
+*.numbers
+*.xlsx
+*.zip

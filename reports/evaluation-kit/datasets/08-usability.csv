@@ -1,0 +1,13 @@
+record_id,date,category,amount
+R1,2026-01-01,Books,10
+R2,2026-01-02,Games,20
+R3,2026-01-03,Books,30
+R4,2026-01-04,Games,
+R5,2026-01-05,Books,50
+R6,2026-01-06,Games,60
+R7,2026-01-07,Books,70
+R8,2026-01-08,Games,
+R9,2026-01-09,Books,90
+R10,2026-01-10,Games,100
+R11,2026-01-11,Books,110
+R3,2026-01-03,Books,30

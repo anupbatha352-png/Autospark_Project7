@@ -1,0 +1,81 @@
+[
+  {
+    "case": "01-service",
+    "file": "datasets/01-service.csv",
+    "description": "Synthetic service requests. IDs identify requests; channel groups the contact method; resolution_days measures time to resolve a request.",
+    "rows": 30,
+    "columns": 5,
+    "sha256": "e3c5088df8234be8d9db6ff5dddc302141dc42697cd45ce9540e03cd8f8bfd77",
+    "provenance": "Generated synthetic data; no real people or records"
+  },
+  {
+    "case": "02-sensors",
+    "file": "datasets/02-sensors.csv",
+    "description": "Synthetic paired temperature and pressure readings. These are measurements, not identifiers.",
+    "rows": 40,
+    "columns": 2,
+    "sha256": "d94e628dd8c421eb57aa548996355444957afc851241c0e1baf952fc76460e24",
+    "provenance": "Generated synthetic data; no real people or records"
+  },
+  {
+    "case": "03-categories",
+    "file": "datasets/03-categories.csv",
+    "description": "Synthetic contact preferences, with no numerical measure. Each row records one response.",
+    "rows": 24,
+    "columns": 2,
+    "sha256": "0b5f2e38d9efb4eadd849efef63cabfd12acda6c5f6ebc51068f905dcac23bf4",
+    "provenance": "Generated synthetic data; no real people or records"
+  },
+  {
+    "case": "04-identifiers",
+    "file": "datasets/04-identifiers.csv",
+    "description": "Synthetic unique record identifiers and unique free-text notes. Neither column is a measured quantity.",
+    "rows": 30,
+    "columns": 2,
+    "sha256": "fc2845c2eefaeb446945fcef91cb3db91881fa2a74a3ea1eb3bb266cc6942371",
+    "provenance": "Generated synthetic data; no real people or records"
+  },
+  {
+    "case": "05-constants",
+    "file": "datasets/05-constants.csv",
+    "description": "Synthetic records whose values do not vary. Repeated records are intentional.",
+    "rows": 12,
+    "columns": 2,
+    "sha256": "5c41c4d6ba9ca9564766785e3157579fbae7acff0ba51fbb123261c89adcf592",
+    "provenance": "Generated synthetic data; no real people or records"
+  },
+  {
+    "case": "06-many-categories",
+    "file": "datasets/06-many-categories.csv",
+    "description": "Synthetic revenue measures for 25 distinct branches. Assess readability and whether filtering would be needed.",
+    "rows": 75,
+    "columns": 2,
+    "sha256": "485eb555cd9c8460e2724918d3efd2d68b36e21dc27a1993d89e5e4e1a9502d2",
+    "provenance": "Generated synthetic data; no real people or records"
+  },
+  {
+    "case": "07-mixed-values",
+    "file": "datasets/07-mixed-values.csv",
+    "description": "Synthetic amounts containing a textual error and dates written in ambiguous/non-uniform formats. Assess what can safely be inferred.",
+    "rows": 4,
+    "columns": 2,
+    "sha256": "4837fd91dd1b8c6c06af17e93dc45e7c92e69622c7bf65484ee5c3ba0aa8af60",
+    "provenance": "Generated synthetic data; no real people or records"
+  },
+  {
+    "case": "08-usability",
+    "file": "datasets/08-usability.csv",
+    "description": "Small synthetic dataset for the usability tasks. Missing values and a duplicate record are deliberate.",
+    "rows": 12,
+    "columns": 4,
+    "sha256": "307e6d470841f2e6dfbebc1dc79f9580e9f8f340204c05bd52b35b44a4dadbbf",
+    "provenance": "Generated synthetic data; no real people or records"
+  },
+  {
+    "case": "09-malformed",
+    "file": "datasets/09-malformed.csv",
+    "description": "Deliberately malformed synthetic CSV for error recovery only; do not score chart recommendations.",
+    "sha256": "77a0a592c9a260599a1cdd82ae6049fd540e4862975e1e4a501150df39d04ae2",
+    "provenance": "Generated synthetic invalid input"
+  }
+]

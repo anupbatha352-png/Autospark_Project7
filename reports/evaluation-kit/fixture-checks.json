@@ -1,0 +1,81 @@
+{
+  "status": "developer fixture verification only; no human review conducted",
+  "checks": [
+    {
+      "case": "01-service",
+      "rows": 30,
+      "columns": 5,
+      "missing_cells": 6,
+      "duplicate_rows": 0,
+      "status": "PASS"
+    },
+    {
+      "case": "02-sensors",
+      "rows": 40,
+      "columns": 2,
+      "missing_cells": 0,
+      "duplicate_rows": 0,
+      "status": "PASS"
+    },
+    {
+      "case": "03-categories",
+      "rows": 24,
+      "columns": 2,
+      "missing_cells": 0,
+      "duplicate_rows": 18,
+      "status": "PASS"
+    },
+    {
+      "case": "04-identifiers",
+      "rows": 30,
+      "columns": 2,
+      "missing_cells": 0,
+      "duplicate_rows": 0,
+      "status": "PASS"
+    },
+    {
+      "case": "05-constants",
+      "rows": 12,
+      "columns": 2,
+      "missing_cells": 0,
+      "duplicate_rows": 11,
+      "status": "PASS"
+    },
+    {
+      "case": "06-many-categories",
+      "rows": 75,
+      "columns": 2,
+      "missing_cells": 0,
+      "duplicate_rows": 0,
+      "status": "PASS"
+    },
+    {
+      "case": "07-mixed-values",
+      "rows": 4,
+      "columns": 2,
+      "missing_cells": 1,
+      "duplicate_rows": 0,
+      "status": "PASS"
+    },
+    {
+      "case": "08-usability",
+      "rows": 12,
+      "columns": 4,
+      "missing_cells": 2,
+      "duplicate_rows": 1,
+      "status": "PASS"
+    },
+    {
+      "case": "09-malformed",
+      "validation": "rejected as intended"
+    },
+    {
+      "case": "08-usability-cleaned",
+      "rows": 11,
+      "missing_cells": 0,
+      "duplicate_rows": 0,
+      "fill_value": 57.0,
+      "status": "PASS"
+    }
+  ]
+}

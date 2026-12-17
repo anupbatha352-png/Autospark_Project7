@@ -1,0 +1,11 @@
+group,zone,visits,spend,margin
+A,East,10,35,20
+B,West,,40,18
+A,West,,36,21
+A,East,12,35,23
+B,East,13,34,23
+B,West,7,33,21
+C,West,18,34,20
+C,East,,90,16
+B,East,9,31,14
+C,West,8,35,13

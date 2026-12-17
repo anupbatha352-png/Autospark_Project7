@@ -1,0 +1,111 @@
+{
+  "checks": {
+    "focus": [
+      "channel|compensation_amount"
+    ],
+    "old_means": [
+      "channel|resolution_days"
+    ],
+    "visits": [
+      70.0,
+      89.5
+    ],
+    "filled": {
+      "visits": 3
+    }
+  },
+  "spark": "4.0.2",
+  "ydata": "4.18.4",
+  "pandas": "2.3.3",
+  "compass": "0.21.2",
+  "plan_sha256": "ba8571c017f9d5766b542072f1210c04910ad12442b5289a55bbee8cf09a95ba",
+  "spark_matches": {
+    "rows": 15,
+    "cols": 15,
+    "missing": 15,
+    "duplicates": 15
+  },
+  "ydata_matches": {
+    "rows": 15,
+    "cols": 15,
+    "missing": 13,
+    "duplicates": 13
+  },
+  "original_results": {
+    "tasks": 17,
+    "mean": 0.8989740082079344,
+    "tie_mean": 0.8989740082079344,
+    "ties": 0,
+    "changes": 17,
+    "different": 9,
+    "ranked_wins": 5,
+    "equal": 12,
+    "ranked_losses": 0
+  },
+  "alphabetical_results": {
+    "tasks": 17,
+    "mean": 0.9019151846785226,
+    "tie_mean": 0.9019151846785226,
+    "ties": 0,
+    "changes": null,
+    "different": 9,
+    "ranked_wins": 6,
+    "equal": 11,
+    "ranked_losses": 0
+  },
+  "compass_results": {
+    "tasks": 17,
+    "mean": 0.9019151846785226,
+    "tie_mean": 0.894516643866849,
+    "ties": 17,
+    "changes": null,
+    "different": 9,
+    "ranked_wins": 6,
+    "equal": 11,
+    "ranked_losses": 0
+  },
+  "coverage_results": {
+    "tasks": 17,
+    "mean": 0.9525991792065663,
+    "tie_mean": 0.9525991792065663,
+    "ties": 10,
+    "changes": null,
+    "different": 3,
+    "ranked_wins": 0,
+    "equal": 17,
+    "ranked_losses": 0
+  },
+  "half_results": {
+    "tasks": 17,
+    "mean": 0.9525991792065663,
+    "tie_mean": 0.9525991792065663,
+    "ties": 6,
+    "changes": null,
+    "different": 0,
+    "ranked_wins": 0,
+    "equal": 17,
+    "ranked_losses": 0
+  },
+  "double_results": {
+    "tasks": 17,
+    "mean": 0.9525991792065663,
+    "tie_mean": 0.9525991792065663,
+    "ties": 6,
+    "changes": null,
+    "different": 0,
+    "ranked_wins": 0,
+    "equal": 17,
+    "ranked_losses": 0
+  },
+  "ranked_results": {
+    "tasks": 17,
+    "mean": 0.9525991792065663,
+    "tie_mean": 0.9525991792065663,
+    "ties": 6,
+    "changes": 0,
+    "different": 0,
+    "ranked_wins": 0,
+    "equal": 17,
+    "ranked_losses": 0
+  }
+}
