@@ -1,6 +1,5 @@
 # Evidence for the AutoSpark report
-
-This repository packages the application and experiments from [the original project](https://github.com/anupbatha352-png/autospark-analytics/tree/e0d0e53072933da767d8672edafdd02e68690c0d). The commit identifiers in the report refer to that repository. All data needed to check the main comparison are included here.
+All data needed to check the main comparison are included here.
 
 | Report | Evidence | What to check |
 |---|---|---|
