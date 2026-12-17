@@ -15,4 +15,4 @@ All data needed to check the main comparison are included here.
 
 Run `python experiments/check_results.py` from the project root to verify the saved comparison against its inputs. The [comparison record](comparison/README.md) explains the protocol, limitations and steps for a full rerun. The [evaluation method](../docs/evaluation.md) gives the timing procedure and scope of the user feedback.
 
-The [original pilot version](https://github.com/anupbatha352-png/autospark-analytics/tree/3cdc5e3f84ea9159b9fac4c59918648907f60495) preceded the [15 December comparison](https://github.com/anupbatha352-png/autospark-analytics/tree/dd18a29eec02eebd4aa8f0c59d56b2ac472d7118). The practitioner follow-up took place after that comparison. Access to the original private history requires separate permission.
+
